@@ -1,12 +1,19 @@
-- 👋 Hi, I’m Alberto Lopez
--    I have extensively developed my skills using outdated technologies, especially in the area of ERP systems. I have a CPIM and a SCM certification. I have been a consultant in those areas.
-- 👀 I’m a data scientist, an associate professor of data engineering and cybersecurity at Universidad Politécnica de Yucatán, associate professor at Tecnológico de Software, cloud and big data consultant as freelancer.
-- 🌱 I’m currently an AWS distributor and in the process of becoming certified I also do some consulting work for Synology products.
-- 💞️ I’m looking to collaborate on any project I could be of use.
--  I have certifications in data science, cybersecurity, and machine learning from Dataiku, Thales, and Codecademy, respectively.
-- 📫 How to reach me betolc@yahoo.com
+# Alberto López Cardoza
 
-<!---
-elmulix/elmulix is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+**Technology Executive · Fractional CTO · AI-Driven Business Transformation**
+
+I connect technology with business results. For more than 30 years I have led technology organizations, software delivery operations and digital transformation initiatives in Mexico and the United States, most recently as Head of Delivery for Latin America at STX Next.
+
+### What I work on
+- **Technology strategy & governance:** where technology, data and AI create value
+- **AI adoption & automation:** executive AI programs and process automation with a business case
+- **Software delivery & nearshore operations:** governance, client management, LATAM engineering teams
+- **Data & security:** data strategy, ISO/IEC 27001 Lead Implementer, cloud architecture
+
+### Background
+Computer Systems Engineer and MBA · Former Director of Data Strategy, Government of Yucatán · Data & AI Tech Lead (Dataiku) for Andersen Consulting · Graduate lecturer in Cloud Computing and DevOps at UNIR · Speaker on AI and software engineering
+
+### Connect
+[LinkedIn](https://www.linkedin.com/in/albertolopezcardoza) · [about.me](https://about.me/Alberto_Lopez_Cardoza)
+
+Open to executive technology roles and Fractional CTO / AI advisory engagements.
